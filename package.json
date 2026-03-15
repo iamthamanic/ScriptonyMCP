@@ -1,0 +1,26 @@
+{
+  "name": "scriptonymcp",
+  "version": "1.0.0",
+  "description": "MCP Server for Scriptony - Auto-generated API integration for Nhost/GraphQL",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js",
+    "prepare": "npm run build"
+  },
+  "keywords": ["mcp", "scriptony", "nhost", "graphql"],
+  "author": "iamthamanic",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "graphql": "^16.8.1",
+    "graphql-request": "^6.1.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.3.0"
+  }
+}
